@@ -1,0 +1,10 @@
+{
+  "$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name":"io.github.jakefleming/fontproofing",
+  "title":"Fontproofing",
+  "description":"Find multilingual font proof texts with sources, reuse terms and editable Hellbox proofs.",
+  "websiteUrl":"https://fontproofing.com/api",
+  "repository":{"url":"https://github.com/jakefleming/fontproofing-examples","source":"github"},
+  "version":"1.0.0",
+  "remotes":[{"type":"streamable-http","url":"https://fontproofing.com/api/mcp"}]
+}
