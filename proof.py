@@ -1,10 +1,10 @@
 import json
 import sys
 from urllib.parse import urlencode
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 def get(url):
-    with urlopen(url, timeout=20) as response:
+    with urlopen(Request(url, headers={"User-Agent": "FontproofingExample/1.0 (+https://fontproofing.com/api)"}), timeout=20) as response:
         return json.load(response)
 
 language = sys.argv[1] if len(sys.argv) > 1 else "Vietnamese"
